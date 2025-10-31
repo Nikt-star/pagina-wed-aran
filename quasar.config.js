@@ -79,7 +79,11 @@ export default defineConfig((/* ctx */) => {
     // https://v2.quasar.dev/quasar-cli-vite/quasar-config-file#framework
     framework: {
       config: {},
-
+      brand: {
+    primary:   '#004A99', // El azul perfecto (ESAN)
+    secondary: '#00843D', // Un verde de ESAN como secundario
+    accent:    '#E6A900', // Un acento (opcional)
+  },
       // iconSet: 'material-icons', // Quasar icon set
       // lang: 'en-US', // Quasar language pack
 
